@@ -2,7 +2,7 @@
 
 <div align='center'>
 
-![WhatsApp API](https://files.catbox.moe/ibz8hp.jpg)
+![WhatsApp API](https://raw.githubusercontent.com/YanzOfficialll/YanzToken/refs/heads/main/IMG-20250823-WA0046.jpg)
 
 </div>
 
